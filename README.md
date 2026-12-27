@@ -1,6 +1,6 @@
 # 🌱 Pyszczko Valley
 
-**Pyszczko Valley** to gra na Game Boya tworzona w **GB Studio 4.3.2**, wokół lore Pani **Asiaf_Kornelia**, której jesteśmy uczniami. Wcale nie sektą.
+**Pyszczko Valley** to gra na Game Boya tworzona w **GB Studio 4.3.3**, wokół lore Pani **Asiaf_Kornelia**, której jesteśmy uczniami. Wcale nie sektą.
 
 Gra jest rozwijana przez fanów i drobne zwierzątka typu wiewiórki, dżdżownice.
 
@@ -38,7 +38,7 @@ Masz pomysł na nową postać, dialog, wydarzenie lub nawiązanie do świata Asi
 
 Możesz zgłaszać propozycje i błędy przez **[GitHub Issues](https://github.com/NikodemPyszczek/PyszczkoValley/issues)** albo przesyłać własne poprawki jako **Pull Request**.
 
-Aby edytować grę, pobierz repozytorium i otwórz plik `Pyszczko Valley.gbsproj` w **GB Studio 4.3.2**.
+Aby edytować grę, pobierz repozytorium i otwórz plik `Pyszczko Valley.gbsproj` w **GB Studio 4.3.3**.
 
 ## 🎨 PixelBoy – generator grafik
 PixelBoy to narzędzie do konwertowania zdjęć i grafik na czterokolorowe tła do GB Studio.
