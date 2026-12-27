@@ -1,0 +1,82 @@
+{
+  "_resourceType": "scene",
+  "id": "1bb99c46-7bd3-4174-b04a-c81333c64ed8",
+  "_index": 9,
+  "name": "Asiaf_welcome",
+  "backgroundId": "c9874174-5c97-4437-95dc-4c4298c8a58e",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "",
+    "default-bg-3",
+    "444c886c-6214-48d7-8e3c-4dca4f65dec7",
+    "",
+    "default-bg-4",
+    "",
+    "",
+    ""
+  ],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_10",
+  "x": 176,
+  "y": 264,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "a0ac027f-b962-4c75-bb68-25bbe937534d"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Witaj wedrowcze."
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "9b004232-847c-41fa-8a42-0a51ba7658ba"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "94c18861-b352-4f49-a64d-52f2e3415077",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 48
+        },
+        "direction": "",
+        "fadeSpeed": "2"
+      },
+      "id": "f286f1fd-6d22-4858-934c-b13df899eb8b"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

@@ -44,7 +44,8 @@
                 "Powiedzial, ze zaczyna\nnowe zycie?",
                 ":("
               ],
-              "__section": "text"
+              "__section": "text",
+              "avatarId": ""
             }
           },
           {
@@ -69,7 +70,7 @@
                 "Znowu uciekl :("
               ],
               "__section": "text",
-              "avatarId": "",
+              "avatarId": "90f031a3-29ea-4633-be67-a72b18ddbbbd",
               "minHeight": 4,
               "maxHeight": 7,
               "textX": 1,

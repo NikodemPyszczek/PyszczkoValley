@@ -25,7 +25,8 @@
       "id": "5277ceed-f26c-4644-9dee-b7d090a4ebb9",
       "command": "EVENT_ACTOR_PUSH",
       "args": {
-        "continue": false
+        "continue": false,
+        "__collapse": true
       }
     }
   ],

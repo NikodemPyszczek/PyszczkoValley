@@ -1,0 +1,160 @@
+{
+  "_resourceType": "sprite",
+  "id": "badea341-ee85-4527-a4ad-c0a6045079f6",
+  "name": "New Piskel",
+  "symbol": "sprite_new_piskel",
+  "states": [
+    {
+      "id": "c00de370-a67a-49d2-8040-b87d190deac5",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "5050e89d-e7aa-4b25-8efb-fd81ef70c012",
+          "frames": [
+            {
+              "id": "f820698b-4a28-471b-b1ce-2518c304ecdb",
+              "tiles": [
+                {
+                  "id": "9eca8b67-bf6e-42ca-9dc5-138c676a50c8",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "550fdfc2-adb7-4062-910b-9072543f3ab8",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "f2b9a4dc-5a4f-47e3-a123-1f6659f14834",
+              "tiles": [
+                {
+                  "id": "caa4bcfe-052a-4a84-9816-0c34cc738b4a",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "7c685cbb-9cbc-44b5-9fca-702478dcaa66",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "40e23cea-3cbc-40e4-a530-9abd3caf2959",
+          "frames": [
+            {
+              "id": "7895d0be-c663-4b33-a822-5e379a993252",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "77e0d52a-b55a-40b9-9722-791463aa2481",
+          "frames": [
+            {
+              "id": "907753a0-14b6-429f-a51d-f586b1b4c579",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "de3f3ab4-f159-49e5-ba98-8d802eef3d6c",
+          "frames": [
+            {
+              "id": "2ddbe410-e80d-4264-9e36-7814a7e2502a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c740906b-774c-4c43-ab65-52e4c54f2fce",
+          "frames": [
+            {
+              "id": "ed8df359-501e-460a-933c-346c357f967b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5bb86da2-63bb-4ea4-8173-04032e5d87d3",
+          "frames": [
+            {
+              "id": "918ac035-d691-45a2-984f-51d2af7bc5cf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2d40fe61-8d33-472b-af15-f318d3c58c15",
+          "frames": [
+            {
+              "id": "beebfe15-6b26-453a-bd80-47d4e9998a9b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d13893b3-a3ca-4db7-b041-abfac6fe464b",
+          "frames": [
+            {
+              "id": "ac90f835-698c-468f-9bbf-a7044f01a674",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 4,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "New Piskel.png",
+  "width": 32,
+  "height": 16,
+  "checksum": "12acd49f98d62edec458c59b45dc175c9116ca5e"
+}

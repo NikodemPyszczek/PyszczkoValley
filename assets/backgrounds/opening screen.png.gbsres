@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "02da215f-7c13-4f0f-9dbf-0081c1a0fd97",
+  "name": "opening screen",
+  "symbol": "bg_opening_screen",
+  "tileColors": "071c+004+07f+006+07e+006+07d+007+07d+008+07b+008+07c+008+07c+008+07c+008+07c+009+07b+00a+079+00b+05!077+002+05!007+054+075+002+053+007+053+075+002+053+008+05!00!074+004+05!00c+073+004+052+00b+072+",
+  "filename": "opening screen.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

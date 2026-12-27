@@ -68,7 +68,8 @@
             "command": "EVENT_TEXT",
             "args": {
               "text": [
-                "HEY!!!\nKEEP OFF MY\nFLOWERS!"
+                "Jak milo,\nze jestes!",
+                "powachaj moje kwiatki"
               ],
               "avatarId": ""
             }
@@ -118,7 +119,7 @@
             "command": "EVENT_ACTOR_EMOTE",
             "args": {
               "actorId": "c4058748-207b-4686-9668-bff37e5bceea",
-              "emoteId": "62ecc274-3e8e-4f49-9da0-32ccab871f1f"
+              "emoteId": "4bc2c3bd-f20f-4497-af7c-38d1653b6e72"
             }
           },
           {

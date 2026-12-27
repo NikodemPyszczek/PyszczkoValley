@@ -17,7 +17,17 @@
   "prefabScriptOverrides": {},
   "symbol": "actor_7",
   "script": [],
-  "startScript": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_SET_STATE",
+      "args": {
+        "actorId": "$self$",
+        "spriteStateId": "",
+        "loopAnim": true
+      },
+      "id": "48fd1bf3-7688-4276-87e2-a311db28532e"
+    }
+  ],
   "updateScript": [],
   "hit1Script": [],
   "hit2Script": [],

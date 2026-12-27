@@ -1,10 +1,10 @@
 {
   "_resourceType": "settings",
-  "worldScrollX": 18,
-  "worldScrollY": 0,
-  "zoom": 100,
+  "worldScrollX": 841,
+  "worldScrollY": 750,
+  "zoom": 175,
   "navigatorSplitSizes": [
-    400,
+    652,
     30,
     30,
     30,

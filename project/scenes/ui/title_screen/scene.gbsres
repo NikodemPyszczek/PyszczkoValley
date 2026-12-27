@@ -81,14 +81,14 @@
                   "id": "a5dddc76-e5fe-424a-9b2b-1ad1834acefb",
                   "command": "EVENT_SWITCH_SCENE",
                   "args": {
-                    "sceneId": "94c18861-b352-4f49-a64d-52f2e3415077",
+                    "sceneId": "1bb99c46-7bd3-4174-b04a-c81333c64ed8",
                     "x": {
                       "type": "number",
-                      "value": 2
+                      "value": 1
                     },
                     "y": {
                       "type": "number",
-                      "value": 48
+                      "value": 1
                     },
                     "direction": "right",
                     "fadeSpeed": "4"

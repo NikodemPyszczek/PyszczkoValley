@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "c9874174-5c97-4437-95dc-4c4298c8a58e",
+  "name": "opening screen LEGIT",
+  "symbol": "bg_opening_screen_legit",
+  "tileColors": "00ea+05!0014+06!0012+053+006+053+008+052+008+053+008+05!009+052+006+05!00b+052+005+053+005+",
+  "filename": "opening screen LEGIT.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}
