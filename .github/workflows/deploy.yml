@@ -25,11 +25,11 @@ jobs:
         with:
           path: game
 
-      - name: Checkout GB Studio 4.3.2
+      - name: Checkout GB Studio 4.3.3
         uses: actions/checkout@v4
         with:
           repository: chrismaltby/gb-studio
-          ref: v4.3.2
+          ref: v4.3.3
           path: gb-studio
           submodules: recursive
 
