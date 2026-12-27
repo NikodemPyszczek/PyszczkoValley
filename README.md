@@ -39,3 +39,8 @@ Masz pomysł na nową postać, dialog, wydarzenie lub nawiązanie do świata Asi
 Możesz zgłaszać propozycje i błędy przez **[GitHub Issues](https://github.com/NikodemPyszczek/PyszczkoValley/issues)** albo przesyłać własne poprawki jako **Pull Request**.
 
 Aby edytować grę, pobierz repozytorium i otwórz plik `Pyszczko Valley.gbsproj` w **GB Studio 4.3.2**.
+
+## 🎨 PixelBoy – generator grafik
+PixelBoy to narzędzie do konwertowania zdjęć i grafik na czterokolorowe tła do GB Studio.
+
+Aby je uruchomić, pobierz plik [PixelBoy.html](PixelBoy.html) i otwórz go w przeglądarce. Nie wymaga instalacji.
