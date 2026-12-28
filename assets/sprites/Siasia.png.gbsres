@@ -1,0 +1,160 @@
+{
+  "_resourceType": "sprite",
+  "id": "0bf7656e-5554-487f-aca7-28e16ae52332",
+  "name": "Siasia",
+  "symbol": "sprite_siasia",
+  "states": [
+    {
+      "id": "5a5970dc-b4cd-457e-a51b-0b0f571df4cb",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "6d3dc45f-ecab-4db5-b9c3-6457ab552b11",
+          "frames": [
+            {
+              "id": "dafc6e6e-0cd5-4b6b-a8a3-5f2610dd0162",
+              "tiles": [
+                {
+                  "id": "3856e7df-1c38-4b4f-820c-f892e857edf6",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "846f9626-65fc-4996-bc31-e0b5aebeb688",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "bc9819b1-0e09-4a64-8e50-10d4b1b2d98f",
+              "tiles": [
+                {
+                  "id": "7d511991-1c85-4e19-a4ad-b79c53042beb",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "dfd988df-06fb-4823-bb3f-cbec72d3b209",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "07d62d8e-4da5-4183-b822-547b75acff86",
+          "frames": [
+            {
+              "id": "20791271-ac20-4b51-8b64-6cbef5ee977c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c5d0a554-2dd8-4c0f-b2fc-6abf7863da0f",
+          "frames": [
+            {
+              "id": "526e6de0-e44c-4503-b719-ff886e7a4b5c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d2637987-3e34-4e42-913a-ba7735c48e97",
+          "frames": [
+            {
+              "id": "b1fa57c1-d273-437d-816c-2c69473962c4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b5e46339-7387-4d9a-bb23-ed657e6c5d38",
+          "frames": [
+            {
+              "id": "732c9efd-9617-4948-a6eb-1da2bef70664",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "485f4cb4-9a4c-4770-a103-13e42be56566",
+          "frames": [
+            {
+              "id": "8c1831e7-d008-484e-b765-91b0f53df2d2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0b9bbf15-5206-491a-b124-6b4000e83029",
+          "frames": [
+            {
+              "id": "ea63f0aa-515b-4a49-b24e-0dc63bd5a46f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "98b63b17-e201-49e8-a10e-8fa66ee32d87",
+          "frames": [
+            {
+              "id": "ce6af79b-dfde-4a7a-8060-5ac9e1650bb3",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 4,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "Siasia.png",
+  "width": 32,
+  "height": 16,
+  "checksum": "88dc9639fa700360eef1145220c2f578a797d851"
+}

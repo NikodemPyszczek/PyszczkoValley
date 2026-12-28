@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "c487603a-afbd-43e9-96e2-ab26b2b78f1b",
+  "name": "pttk menu",
+  "symbol": "bg_pttk_menu",
+  "tileColors": "",
+  "filename": "pttk menu.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

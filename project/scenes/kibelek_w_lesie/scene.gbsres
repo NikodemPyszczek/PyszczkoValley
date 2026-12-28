@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "ea571595-ae94-479e-99fe-5ffd84ed914c",
+  "_index": 11,
+  "name": "kibelek w lesie",
+  "backgroundId": "7feac97f-31eb-41f7-a30e-edc72f241e1f",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_12",
+  "x": 1216,
+  "y": 88,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

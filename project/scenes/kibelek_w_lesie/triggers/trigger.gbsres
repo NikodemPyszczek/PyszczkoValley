@@ -1,0 +1,41 @@
+{
+  "_resourceType": "trigger",
+  "id": "5745ffed-5a92-4402-9027-79dedf0b4ad8",
+  "name": "",
+  "prefabId": "",
+  "x": 10,
+  "y": 10,
+  "symbol": "trigger_21",
+  "prefabScriptOverrides": {},
+  "width": 1,
+  "height": 1,
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "To kibelek!"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "b53de24c-6353-43f8-947f-1624c89d0d51"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 0
+}

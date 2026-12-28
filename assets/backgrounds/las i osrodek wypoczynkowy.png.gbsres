@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "20e37420-d459-4746-9052-bf48ec90f95b",
+  "name": "las i osrodek wypoczynkowy",
+  "symbol": "bg_las_i_osrodek_wypoczynko",
+  "tileColors": "0521+006+0542+009+051a+005+0523+005+05!078+0518+007+0521+007+051f+00c+058+072+0520+072+054+072+0512+07c+052+072+051c+074+053f8+",
+  "filename": "las i osrodek wypoczynkowy.png",
+  "width": 40,
+  "height": 36,
+  "imageWidth": 320,
+  "imageHeight": 288
+}

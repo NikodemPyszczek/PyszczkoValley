@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "a7c1f450-da65-40f6-b00a-9d08da41319f",
+  "name": "kibelek16",
+  "symbol": "sprite_kibelek16",
+  "states": [
+    {
+      "id": "37ec2056-5dfc-473a-9f8f-92fe785a1047",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "2a9678ee-77ab-479c-ac4e-aa19c8da1e8b",
+          "frames": [
+            {
+              "id": "d8a1f845-06fe-4c27-8a8b-0dc780618713",
+              "tiles": [
+                {
+                  "id": "4a470c19-a094-4b9c-9a7f-3fabb2058a93",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "7ac592b4-8841-41f3-9351-f85cb7e0efbf",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "31cf6755-8bcf-4cc8-9b84-46f2abe8730e",
+          "frames": [
+            {
+              "id": "11947e95-0f9f-4f00-99b2-602b2d5ead5b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ec54b4b1-64bc-405a-92e7-6ff9189213f8",
+          "frames": [
+            {
+              "id": "f14b6fee-9234-4e8d-b177-14eb0c0b8128",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "81aaa1ea-9ba2-4cfb-b72a-80efb9ac3f3c",
+          "frames": [
+            {
+              "id": "96d3ad9d-876e-4c86-8e97-2b916a596538",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "48dd7472-c27e-4be8-b8bf-af01dac4904f",
+          "frames": [
+            {
+              "id": "ce806ede-b5ac-4a01-8ee0-efc42ab0be08",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d5905956-b41f-4e7c-b610-769859542542",
+          "frames": [
+            {
+              "id": "3dc16657-ab19-40f3-b738-985a8759c1e6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3880f7d6-684d-45aa-8584-9a007c13e07a",
+          "frames": [
+            {
+              "id": "c743c6ea-83a9-4c95-a088-23b5f4d3db82",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "486e0d17-33fc-4de0-a02f-6a889f689681",
+          "frames": [
+            {
+              "id": "98532b3e-61d7-473c-bf35-77f3db83cf73",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "kibelek16.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "43f24062c45829e0bbe492659305c11d2d724ddc"
+}

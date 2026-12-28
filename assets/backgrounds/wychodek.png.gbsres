@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "7feac97f-31eb-41f7-a30e-edc72f241e1f",
+  "name": "wychodek",
+  "symbol": "bg_20240504_154953_gb_160x1",
+  "tileColors": "01168+",
+  "filename": "wychodek.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

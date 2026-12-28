@@ -1,0 +1,40 @@
+{
+  "_resourceType": "scene",
+  "id": "39631081-7cc7-40b9-b9e4-9a80b850bed6",
+  "_index": 10,
+  "name": "osrodek wypoczynkowy",
+  "backgroundId": "20e37420-d459-4746-9052-bf48ec90f95b",
+  "tilesetId": "",
+  "width": 40,
+  "height": 36,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "",
+    "default-bg-6",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "spritePaletteIds": [],
+  "collisions": "0f120+003+0f20+008+0f21+004+0f2+002+0f12+003+0fc+009+0ff+004+0fc+00a+0f5+004+0f5+004+0fb+002+0f2+001b+0f9+001e+0fa+001e+0f9+001e+0fa+001e+0fb+001d+0fa+001f+0f9+0020+0f8+0020+0f7+0021+0f8+0021+0f8+0020+0f8+0020+0f8+0021+0fb+001e+0fc+001c+0fa+00!0f!001a+0fe+0019+0fe+0018+0ff+0015+0f2+00!0ff+003+0f3+00e+0f14+0010+0f18+00!0f2+002+0f2+008+0f21+005+0f14+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_11",
+  "x": 1112,
+  "y": 472,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "4b17ca0e-fe90-4369-9a59-a356b9f4ad11"
+      },
+      "id": "08d14cfe-9a3e-4bd5-bdb5-4ec95067542d"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}
